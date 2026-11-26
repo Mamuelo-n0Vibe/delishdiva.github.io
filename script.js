@@ -5,31 +5,31 @@
 const CONFIG = {
   // When this week's drop closes for new requests (local time).
   // Format: "YYYY-MM-DDTHH:MM:SS"
-  dropEndsAt: "2026-11-30T20:00:00",
+  dropEndsAt: "2026-12-02T23:59:59",
 
   // Where and when people pick up their boxes (only shown as info —
   // anyone ordering through DiDi gets theirs delivered instead).
   pickup: {
-    where: "TODO: ej. Starbucks Av. Nuevo León, Condesa",
-    when: "TODO: ej. Domingo 30 de noviembre, 5–7 pm"
+    where: "Bondojito 215, Las Américas, Álvaro Obregón, 01120 Ciudad de México, CDMX",
+    when: "Viernes 4 de Diciembre de 3-5PM"
   },
 
   // How many boxes of EACH flavor you're making this week, and how many
   // are already claimed. Update "claimed" by hand as requests come in.
   flavors: {
-    "Chocolate y Almendras": { total: 10, claimed: 0 },
-    "Pistacho":              { total: 10, claimed: 0 },
-    "Caja Mixta (6+6)":      { total: 5,  claimed: 0 }
+    "Chocolate y Almendras": { total: 20, claimed: 0 },
+    "Pistacho":              { total: 20, claimed: 0 },
+    "Caja Mixta (6+6)":      { total: 10,  claimed: 1 }
   },
 
   // Your Google Form link (Forms → Send → link icon → copy).
-  googleFormUrl: "https://forms.gle/TODO-REPLACE-WITH-YOUR-FORM-LINK",
+  googleFormUrl: "https://forms.gle/GYpS97NUPjv7mE2cA",
 
   // WhatsApp number in international format, no symbols, e.g. "5215512345678"
-  whatsappNumber: "5215500000000",
+  whatsappNumber: "5215518210797",
 
   // Your DiDi Food storefront link (or app order link).
-  didiLink: "https://TODO-REPLACE-WITH-YOUR-DIDI-LINK"
+  didiLink: "https://www.didi-food.com/es-MX/food/"
 };
 
 /* ====================== Glitch transition ====================== */
