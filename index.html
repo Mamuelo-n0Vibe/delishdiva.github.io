@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DelishDiva — Galletas rellenas, por tiempo limitado</title>
+<meta name="description" content="DelishDiva: galletas rellenas hechas a mano en CDMX. Drops semanales, cantidad limitada.">
+<link rel="icon" href="assets/mark-alt.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="phase-bland">
+
+<!-- ============ PHASE 1: THE BORING SITE ============ -->
+<div id="bland-site">
+  <header class="b-header">
+    <span class="b-burger">☰ Menú</span>
+    <span class="b-wordmark">DelishDiva</span>
+    <button class="b-cta" id="order-btn-bland">Ordenar</button>
+  </header>
+
+  <main class="b-main">
+    <p class="b-pill">Disponible esta semana</p>
+    <h1 class="b-h1">Galletas horneadas frescas, para ti.</h1>
+    <p class="b-sub">Nuevos sabores cada semana. Cantidad limitada mientras dure.</p>
+
+    <section class="b-grid">
+      <article class="b-card">
+        <div class="b-art" aria-hidden="true"><span class="b-art-ph" aria-hidden="true"></span></div>
+        <h3>Galleta Clásica</h3>
+        <p>Nuestra receta de siempre, horneada todos los días.</p>
+      </article>
+      <article class="b-card">
+        <div class="b-art" aria-hidden="true"><span class="b-art-ph" aria-hidden="true"></span></div>
+        <h3>Galleta de Temporada</h3>
+        <p>Un sabor especial, disponible solo por tiempo limitado.</p>
+      </article>
+      <article class="b-card">
+        <div class="b-art" aria-hidden="true"><span class="b-art-ph" aria-hidden="true"></span></div>
+        <h3>Caja Especial</h3>
+        <p>La combinación perfecta para compartir, o no.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="b-footer">© 2026 DelishDiva. Todos los derechos reservados.</footer>
+
+  <button id="skip-link" aria-label="Saltar a la verdadera página">¿Ya nos conoces? Entra →</button>
+</div>
+
+<!-- Transition overlay -->
+<div id="glitch-overlay" aria-hidden="true">
+  <div class="scan"></div>
+  <div class="bar b1"></div>
+  <div class="bar b2"></div>
+  <div class="bar b3"></div>
+  <div class="glitch-overlay-text chrome-text">LOADING REAL_SITE.EXE…</div>
+</div>
+
+<!-- ============ PHASE 2: THE REAL SITE ============ -->
+<div id="glitch-site">
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>NUEVO DROP // CANTIDAD LIMITADA, NO FINGIDA // HECHO A MANO, NO EN FÁBRICA // CERO GREENWASHING // PEDIDOS ABIERTOS // NUEVO DROP // CANTIDAD LIMITADA, NO FINGIDA // HECHO A MANO, NO EN FÁBRICA // CERO GREENWASHING // PEDIDOS ABIERTOS //</span>
+      <span>NUEVO DROP // CANTIDAD LIMITADA, NO FINGIDA // HECHO A MANO, NO EN FÁBRICA // CERO GREENWASHING // PEDIDOS ABIERTOS // NUEVO DROP // CANTIDAD LIMITADA, NO FINGIDA // HECHO A MANO, NO EN FÁBRICA // CERO GREENWASHING // PEDIDOS ABIERTOS //</span>
+    </div>
+  </div>
+
+  <header class="y-header">
+    <a href="#top" class="y-brand">
+      <span class="y-wordmark-text">Delish<span class="y-wordmark-diva">Diva</span></span>
+    </a>
+    <nav class="y-nav">
+      <a href="#sabores">Sabores</a>
+      <a href="#pedir">Pedir</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="y-status" id="status-widget">
+      <span class="status-normal"><span class="dot"></span> ONLINE · <span id="clock">--:--:--</span></span>
+      <span class="status-glitch-line" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="y-hero">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <div class="blob blob-c"></div>
+      <img src="assets/osito.svg" alt="" class="y-osito" aria-hidden="true">
+      <h1 class="glitch-text" data-text="DELISHDIVA">DELISHDIVA</h1>
+      <p class="y-tagline">Galletas rellenas, horneadas en una cocina de verdad en la CDMX.<br>Lote chico, drop semanal — y cuando se acaba, se acaba. No fingimos que hay más atrás.</p>
+      <a href="#pedir" class="y-btn-glow">Ver el drop de esta semana ↓</a>
+    </section>
+
+    <section class="y-about">
+      <div class="y-about-text">
+        <p><strong>Aquí no hay "100% nada."</strong> No somos una marca de wellness disfrazada de galletería, y no le vamos a poner un sello verde a algo horneado en una cocina normal con mantequilla normal. Esto es una galleta rellena, hecha a mano, en tandas chiquitas, por una persona — no por una fábrica ni por una campaña de greenwashing.</p>
+        <p>Es dolorosamente rica, probablemente no te hace bien, y es la única promesa que te vamos a hacer. Horneamos un lote, lo anunciamos, se acaba, y ya — no hay carrito fingiendo que el inventario es infinito.</p>
+      </div>
+      <div class="y-seal-cluster" aria-hidden="true">
+        <figure class="y-seal">
+          <img src="assets/logo-alt.svg" alt="">
+          <figcaption>sello de que esto es real</figcaption>
+        </figure>
+        <span class="y-sticker">100%<em>*</em><small>*no, no vamos a decir de qué</small></span>
+      </div>
+    </section>
+
+    <section id="sabores" class="y-drop">
+      <div class="y-drop-head">
+        <h2>Drop de esta semana</h2>
+        <div class="y-countdown-wrap">
+          <p class="y-deadline-readable">Las solicitudes cierran: <strong id="deadline-readable">—</strong></p>
+          <div class="y-countdown" id="countdown" role="timer" aria-label="Tiempo restante para pedir">
+            <span id="cd-d">00</span>d <span id="cd-h">00</span>h <span id="cd-m">00</span>m <span id="cd-s">00</span>s
+          </div>
+        </div>
+      </div>
+
+      <div class="y-flavors">
+        <article class="y-flavor-card tilt-l">
+          <span class="y-badge">favorita</span>
+          <h3>Chocolate y Almendras</h3>
+          <p>Masa de chocolate con almendra tostada, rellena de barra Turín 46% y suficiente sal de mar para que se sienta antojo, no culpa.</p>
+          <ul class="y-prices y-prices--compare">
+            <li class="y-prices-head"><span></span><span>Directo</span><span>DiDi</span></li>
+            <li><span>Caja de 6</span><b>$150</b><b>$215</b></li>
+            <li><span>Caja de 12</span><b>$260</b><b>$375</b></li>
+            <li><span>Caja de 20</span><b>$425</b><b>$610</b></li>
+          </ul>
+          <div class="y-flavor-stock" data-flavor="Chocolate y Almendras">
+            <div class="y-stock-bar small"><div class="y-stock-fill"></div></div>
+            <p class="y-stock-label">cargando disponibilidad…</p>
+          </div>
+          <button class="y-pick" data-flavor="Chocolate y Almendras">Pedir este sabor</button>
+        </article>
+
+        <article class="y-flavor-card tilt-r">
+          <span class="y-badge">nuevo</span>
+          <h3>Pistacho</h3>
+          <p>Masa de pistacho con pistachos tostados de verdad y un centro de crema de pistacho que hicimos nosotros, porque comprarla ya hecha nos pareció hacer trampa.</p>
+          <ul class="y-prices y-prices--compare">
+            <li class="y-prices-head"><span></span><span>Directo</span><span>DiDi</span></li>
+            <li><span>Caja de 6</span><b>$250</b><b>$360</b></li>
+            <li><span>Caja de 12</span><b>$500</b><b>$715</b></li>
+            <li><span>Caja de 20</span><b>$700</b><b>$1,000</b></li>
+          </ul>
+          <div class="y-flavor-stock" data-flavor="Pistacho">
+            <div class="y-stock-bar small"><div class="y-stock-fill"></div></div>
+            <p class="y-stock-label">cargando disponibilidad…</p>
+          </div>
+          <button class="y-pick" data-flavor="Pistacho">Pedir este sabor</button>
+        </article>
+
+        <article class="y-flavor-card tilt-l">
+          <span class="y-badge">mixta</span>
+          <h3>Caja Mixta</h3>
+          <p>6 Chocolate y Almendras + 6 Pistacho, para cuando no quieres decidir y tampoco quieres que te juzguen por eso.</p>
+          <ul class="y-prices y-prices--compare">
+            <li class="y-prices-head"><span></span><span>Directo</span><span>DiDi</span></li>
+            <li><span>Caja de 12</span><b>$400</b><b>$575</b></li>
+          </ul>
+          <div class="y-flavor-stock" data-flavor="Caja Mixta (6+6)">
+            <div class="y-stock-bar small"><div class="y-stock-fill"></div></div>
+            <p class="y-stock-label">cargando disponibilidad…</p>
+          </div>
+          <button class="y-pick" data-flavor="Caja Mixta (6+6)">Pedir este sabor</button>
+        </article>
+      </div>
+
+      <div class="y-pickup">
+        <h3>Punto de entrega (para recoger)</h3>
+        <p><strong>Dónde:</strong> <span id="pickup-where">—</span></p>
+        <p><strong>Cuándo:</strong> <span id="pickup-when">—</span></p>
+        <p class="y-pickup-note">¿Pediste por DiDi? No hace falta que vengas — para eso existe DiDi.</p>
+      </div>
+
+      <div class="y-didi">
+        <h3>¿Prefieres que te lo lleve DiDi?</h3>
+        <p>El precio por DiDi ya trae la comisión de la app incluida — no es que de repente seamos más caros, es que DiDi también quiere su mordida.</p>
+        <a href="#" id="didi-link" class="y-btn-glow" target="_blank" rel="noopener">Pide por DiDi →</a>
+      </div>
+    </section>
+
+    <section id="pedir" class="y-order">
+      <h2>Pide tu caja</h2>
+      <p class="y-order-note">Llena el formulario con tu nombre, WhatsApp y el sabor que quieres. Es una <strong>solicitud</strong>, no una compra — no se te cobra nada hasta que confirmemos que sí hay para ti.</p>
+
+      <a href="#" id="google-form-link" class="y-submit y-submit-link" target="_blank" rel="noopener">Llenar formulario de pedido →</a>
+      <p class="y-form-status" id="order-closed-note" hidden>Este drop ya se agotó. Escríbenos por WhatsApp y te avisamos cuando abra el siguiente.</p>
+
+      <a id="whatsapp-link" class="y-whatsapp" href="#" target="_blank" rel="noopener">o escríbenos directo por WhatsApp →</a>
+    </section>
+
+  </main>
+
+  <footer id="contacto" class="y-footer">
+    <img src="assets/mark.svg" alt="" class="y-footer-mark" aria-hidden="true">
+    <p>DelishDiva · Ciudad de México · pedidos por drop, no por catálogo</p>
+    <div class="y-contact">
+      <a id="footer-email" href="#">—</a>
+      <span class="y-contact-sep">·</span>
+      <a id="footer-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="y-fineprint">mejor visto con hambre y wifi decente · última actualización: <span id="last-updated"></span></p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
