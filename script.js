@@ -5,13 +5,13 @@
 const CONFIG = {
   // When this week's drop closes for new requests (local time).
   // Format: "YYYY-MM-DDTHH:MM:SS"
-  dropEndsAt: "2026-11-30T20:00:00",
+  dropEndsAt: "2026-12-03T23:59:59",
 
   // Where and when people pick up their boxes (only shown as info —
   // anyone ordering through DiDi gets theirs delivered instead).
   pickup: {
-    where: "TODO: ej. Starbucks Av. Nuevo León, Condesa",
-    when: "TODO: ej. Domingo 30 de noviembre, 5–7 pm"
+    where: "Monumento a Abraham Lincoln, Calle Julio Verne s/n, Polanco, Miguel Hidalgo",
+    when: "Sabado 5 de diciembre, 10-12 am"
   },
 
   // How many boxes of EACH flavor you're making this week, and how many
@@ -23,16 +23,16 @@ const CONFIG = {
   },
 
   // Your Google Form link (Forms → Send → link icon → copy).
-  googleFormUrl: "https://forms.gle/TODO-REPLACE-WITH-YOUR-FORM-LINK",
+  googleFormUrl: "https://forms.gle/JFWudYWjEkSoqY2w6",
 
   // WhatsApp number in international format, no symbols, e.g. "5215512345678"
-  whatsappNumber: "5215500000000",
+  whatsappNumber: "55331821970781",
 
   // Your DiDi Food storefront link (or app order link).
-  didiLink: "https://TODO-REPLACE-WITH-YOUR-DIDI-LINK",
+  didiLink: "https://www.didi-food.com/",
 
   // General contact email, shown only in the footer (not used for orders).
-  contactEmail: "hello@delishdiva.com"
+  contactEmail: "contact@delishdiva.com"
 };
 
 /* ====================== Glitch transition ====================== */
