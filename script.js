@@ -17,9 +17,9 @@ const CONFIG = {
   // How many boxes of EACH flavor you're making this week, and how many
   // are already claimed. Update "claimed" by hand as requests come in.
   flavors: {
-    "Chocolate y Almendras": { total: 10, claimed: 0 },
+    "Chocolate y Almendras": { total: 10, claimed: 3 },
     "Pistacho":              { total: 10, claimed: 0 },
-    "Caja Mixta (6+6)":      { total: 5,  claimed: 0 }
+    "Caja Mixta (6+6)":      { total: 5,  claimed: 1 }
   },
 
   // Your Google Form link (Forms → Send → link icon → copy).
