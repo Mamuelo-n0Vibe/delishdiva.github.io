@@ -5,13 +5,13 @@
 const CONFIG = {
   // When this week's drop closes for new requests (local time).
   // Format: "YYYY-MM-DDTHH:MM:SS"
-  dropEndsAt: "2026-11-30T20:00:00",
+  dropEndsAt: "2026-12-09T23:59:59",
 
   // Where and when people pick up their boxes (only shown as info.
   // Anyone ordering through DiDi gets theirs delivered instead).
   pickup: {
-    where: "TODO: ej. Starbucks Av. Nuevo León, Condesa",
-    when: "TODO: ej. Domingo 30 de noviembre, 5–7 pm"
+    where: "Monumento a Abraham Lincoln, Calle Julio Verne, Polanco, Miguel Hidalgo",
+    when: "Sabado 12 de diciembre, 10am-1pm"
   },
 
   // Chocolate y Almendras and Pistacho are tracked by individual cookie
@@ -19,22 +19,22 @@ const CONFIG = {
   // fixed bundle, so it stays tracked by box (unit: "boxes"). Update
   // "claimed" by hand as requests come in.
   flavors: {
-    "Chocolate y Almendras": { unit: "cookies", total: 150, claimed: 0 },
-    "Pistacho":              { unit: "cookies", total: 150, claimed: 0 },
-    "Caja Mixta (6+6)":      { unit: "boxes",   total: 5,   claimed: 0 }
+    "Chocolate y Almendras": { unit: "cookies", total: 60, claimed: 32 },
+    "Pistacho":              { unit: "cookies", total: 60, claimed: 36 },
+    "Caja Mixta (6+6)":      { unit: "boxes",   total: 10,   claimed: 5 }
   },
 
   // Your Google Form link (Forms → Send → link icon → copy).
-  googleFormUrl: "https://forms.gle/TODO-REPLACE-WITH-YOUR-FORM-LINK",
+  googleFormUrl: "https://forms.gle/Cqq3rc6m7crm2Hju8",
 
   // WhatsApp number in international format, no symbols, e.g. "5215512345678"
-  whatsappNumber: "5215500000000",
+  whatsappNumber: "559616485623",
 
   // Your DiDi Food storefront link (or app order link).
-  didiLink: "https://TODO-REPLACE-WITH-YOUR-DIDI-LINK",
+  didiLink: "https://www.didi-food.com/es-MX/food/search?q=delish%20diva&search_word_source",
 
   // General contact email, shown only in the footer (not used for orders).
-  contactEmail: "hello@delishdiva.com",
+  contactEmail: "misasespinosaman@gmail.com",
 
   // ===== MCCI donation tracker =====
   // Update after each of the first three drops. status: "pending" |
@@ -52,7 +52,7 @@ const CONFIG = {
   fishGame: {
     // A Firebase Realtime Database REST URL (free tier is plenty).
     // Leave the TODO in place to keep the game off until you set one up.
-    dbUrl: "https://TODO-REPLACE-WITH-YOUR-FIREBASE-URL.firebaseio.com",
+    dbUrl: "https://console.firebase.google.com/project/delish-diva-database/database/delish-diva-database-default-rtdb/data/~2F",
     pollSeconds: 20,        // how often a visitor's browser checks for a catch
     highStockRatio: 0.6,    // "cookie counter high": remaining/total must exceed this
     lowOrderRatio: 0.25,    // "low current orders": claimed/total must be under this
