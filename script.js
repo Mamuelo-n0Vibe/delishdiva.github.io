@@ -310,6 +310,7 @@ function initBackendGlitch(){
    flying past, a big warning box, then it just stops. Skipped entirely
    for reduced motion, and only once per page load (not recurring). */
 function initRaptureGlitch(){
+  if (!CONFIG.raptureGlitchEnabled) return;
   if (reduceMotion) return;
 
   const delay = 60000 + Math.random() * 60000; // 60–120s
