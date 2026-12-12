@@ -5,13 +5,13 @@
 const CONFIG = {
   // When this week's drop closes for new requests (local time).
   // Format: "YYYY-MM-DDTHH:MM:SS"
-  dropEndsAt: "2026-12-09T23:59:59",
+  dropEndsAt: "2026-12-16T23:59:59",
 
   // Where and when people pick up their boxes (only shown as info.
   // Anyone ordering through DiDi gets theirs delivered instead).
   pickup: {
     where: "Monumento a Abraham Lincoln, Calle Julio Verne, Polanco, Miguel Hidalgo",
-    when: "Sabado 12 de diciembre, 10am-1pm"
+    when: "Sabado 19 de diciembre, 10am-1pm"
   },
 
   // Chocolate y Almendras and Pistacho are tracked by individual cookie
