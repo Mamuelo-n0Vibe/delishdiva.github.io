@@ -492,29 +492,44 @@ h1,h2,h3{font-family:'Fredoka',sans-serif;margin:0;}
   body.rapture-active .rg-crack,body.rapture-active .rg-fish,body.rapture-active .rg-warning{animation:none;}
 }
 /* ====================================================
-   POLAROID FLOAT POSITIONING
+   POLAROID FLOAT POSITIONING (FIXED LAYOUT)
    ==================================================== */
 
-@media (min-width: 641px) {
+/* 1. Stop the container from cutting off the polaroids that hang over the edge */
+.y-manifesto {
+  overflow: visible !important;
+}
+
+/* 2. Force every text block to clear the floats, restoring vertical hierarchy */
+.y-manifesto-block {
+  clear: both;
+}
+
+/* 3. Position the polaroids so they hang off the edges halfway */
+@media (min-width: 768px) {
   .polaroid-side-left {
     float: left;
-    /* Negative left margin pulls it outside the text column slightly */
-    margin: 5px 24px 10px -60px; 
+    /* The -120px pulls exactly half the image out of the left edge */
+    margin: 5px 24px 10px -120px; 
+    position: relative;
+    z-index: 10;
   }
   
   .polaroid-side-right {
     float: right;
-    /* Negative right margin pulls it outside the text column slightly */
-    margin: 5px -60px 10px 24px; 
+    /* The -120px pulls exactly half the image out of the right edge */
+    margin: 5px -120px 10px 24px; 
+    position: relative;
+    z-index: 10;
   }
 }
 
-/* On mobile screens, remove the floats and center them so text remains readable */
-@media (max-width: 640px) {
+/* 4. On smaller screens, stack them neatly in the center like the old polaroids */
+@media (max-width: 767px) {
   .polaroid-side-left, 
   .polaroid-side-right {
     display: block;
     float: none;
-    margin: 20px auto 25px auto;
+    margin: 40px auto;
   }
 }
