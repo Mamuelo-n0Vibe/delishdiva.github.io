@@ -492,41 +492,60 @@ h1,h2,h3{font-family:'Fredoka',sans-serif;margin:0;}
   body.rapture-active .rg-crack,body.rapture-active .rg-fish,body.rapture-active .rg-warning{animation:none;}
 }
 /* ====================================================
-   POLAROID SIDE-BY-SIDE LAYOUT (RIGID BOXES)
+   NEW ASSET-BASED POLAROIDS & STICKER
    ==================================================== */
 
-/* Create a clean, structural 2-column box layout */
-.layout-side-by-side {
-  display: flex;
-  align-items: center; /* Centers the image vertically with the text */
-  gap: 40px; /* Spacing between the text and the polaroid */
-  margin-bottom: 42px; 
+/* Sticker Image Scaling */
+.sticker-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures it perfectly fills the dotted circle */
+  border-radius: 50%;
+  /* Optional: slightly scale down if you want space between the image and the dotted line */
+  /* transform: scale(0.95); */
 }
 
-/* Reverses the order so the image is on the right */
-.layout-side-by-side.reverse {
-  flex-direction: row-reverse;
+/* Asset Polaroid Container */
+.polaroid-asset {
+  position: relative;
+  display: inline-block;
+  width: 240px; /* Matches your polaroid-lg width */
+  margin: 0;
 }
 
-/* The text box - keeps paragraphs horizontal and straight */
-.layout-text {
-  flex: 1; 
-  min-width: 0; 
+/* The transparent scanned PNG frame */
+.polaroid-asset-frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  pointer-events: none; /* Allows right-clicking/saving the actual photo underneath */
+  display: block;
 }
 
-/* The image box - locks the polaroid size */
-.layout-image {
-  flex-shrink: 0;
-  width: 240px; 
+/* The actual photo sitting behind the frame */
+.polaroid-asset-photo {
+  position: absolute;
+  z-index: 1;
+  /* Adjust these slightly if the cutouts on 15.png/16.png are offset */
+  top: 6.5%; 
+  left: 6.5%;
+  width: 87%;
+  height: 71%;
+  object-fit: cover; 
 }
 
-/* Mobile fallback: Stacks them vertically on small screens */
-@media (max-width: 768px) {
-  .layout-side-by-side,
-  .layout-side-by-side.reverse {
-    flex-direction: column;
-  }
-  .layout-image {
-    margin: 20px auto;
-  }
+/* Caption styling mimicking your existing setup */
+.polaroid-asset figcaption {
+  font-family: 'Space Mono', monospace;
+  font-size: .62rem;
+  text-align: center;
+  margin-top: 8px;
+  color: var(--ink);
+  opacity: .7;
+  letter-spacing: .02em;
 }
+
+/* Rotation utility classes to match your previous inline rotations */
+.p-tilt-left { transform: rotate(-3deg); }
+.p-tilt-right { transform: rotate(2deg); }
