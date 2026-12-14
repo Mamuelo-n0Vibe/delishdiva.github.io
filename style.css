@@ -491,3 +491,30 @@ h1,h2,h3{font-family:'Fredoka',sans-serif;margin:0;}
   body.glitching #bland-site,body.glitching #glitch-overlay{animation:none;}
   body.rapture-active .rg-crack,body.rapture-active .rg-fish,body.rapture-active .rg-warning{animation:none;}
 }
+/* ====================================================
+   POLAROID FLOAT POSITIONING
+   ==================================================== */
+
+@media (min-width: 641px) {
+  .polaroid-side-left {
+    float: left;
+    /* Negative left margin pulls it outside the text column slightly */
+    margin: 5px 24px 10px -60px; 
+  }
+  
+  .polaroid-side-right {
+    float: right;
+    /* Negative right margin pulls it outside the text column slightly */
+    margin: 5px -60px 10px 24px; 
+  }
+}
+
+/* On mobile screens, remove the floats and center them so text remains readable */
+@media (max-width: 640px) {
+  .polaroid-side-left, 
+  .polaroid-side-right {
+    display: block;
+    float: none;
+    margin: 20px auto 25px auto;
+  }
+}
