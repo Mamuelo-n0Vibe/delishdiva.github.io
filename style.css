@@ -491,3 +491,42 @@ h1,h2,h3{font-family:'Fredoka',sans-serif;margin:0;}
   body.glitching #bland-site,body.glitching #glitch-overlay{animation:none;}
   body.rapture-active .rg-crack,body.rapture-active .rg-fish,body.rapture-active .rg-warning{animation:none;}
 }
+/* ====================================================
+   POLAROID SIDE-BY-SIDE LAYOUT (RIGID BOXES)
+   ==================================================== */
+
+/* Create a clean, structural 2-column box layout */
+.layout-side-by-side {
+  display: flex;
+  align-items: center; /* Centers the image vertically with the text */
+  gap: 40px; /* Spacing between the text and the polaroid */
+  margin-bottom: 42px; 
+}
+
+/* Reverses the order so the image is on the right */
+.layout-side-by-side.reverse {
+  flex-direction: row-reverse;
+}
+
+/* The text box - keeps paragraphs horizontal and straight */
+.layout-text {
+  flex: 1; 
+  min-width: 0; 
+}
+
+/* The image box - locks the polaroid size */
+.layout-image {
+  flex-shrink: 0;
+  width: 240px; 
+}
+
+/* Mobile fallback: Stacks them vertically on small screens */
+@media (max-width: 768px) {
+  .layout-side-by-side,
+  .layout-side-by-side.reverse {
+    flex-direction: column;
+  }
+  .layout-image {
+    margin: 20px auto;
+  }
+}
