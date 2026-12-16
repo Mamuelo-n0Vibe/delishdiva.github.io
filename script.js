@@ -34,7 +34,7 @@ const CONFIG = {
   didiLink: "https://www.didi-food.com/es-MX/food/search?q=delish%20diva&search_word_source",
 
   // General contact email, shown only in the footer (not used for orders).
-  contactEmail: "misasespinosaman@gmail.com",
+  contactEmail: "contact.delishdiva@gmail.com",
 
   // ===== MCCI donation tracker =====
   // Update after each of the first three drops. status: "pending" |
