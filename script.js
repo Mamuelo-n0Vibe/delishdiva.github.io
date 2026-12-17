@@ -5,7 +5,7 @@
 const CONFIG = {
   // When this week's drop closes for new requests (local time).
   // Format: "YYYY-MM-DDTHH:MM:SS"
-  dropEndsAt: "2026-12-16T23:59:59",
+  dropEndsAt: "2026-12-18T23:59:59",
 
   // Where and when people pick up their boxes (only shown as info.
   // Anyone ordering through DiDi gets theirs delivered instead).
@@ -21,7 +21,7 @@ const CONFIG = {
   flavors: {
     "Chocolate y Almendras": { unit: "cookies", total: 60, claimed: 32 },
     "Pistacho":              { unit: "cookies", total: 60, claimed: 36 },
-    "Caja Mixta (6+6)":      { unit: "boxes",   total: 10,   claimed: 5 }
+    "Caja Mixta (6+6)":      { unit: "boxes",   total: 10,   claimed: 7 }
   },
 
   // Your Google Form link (Forms → Send → link icon → copy).
